@@ -1,0 +1,5 @@
+{
+  "name": "Scholar Sidekick",
+  "description": "A tool to extract insights, todos, and other items from meeting transcripts and organize them on a visual workspace. Ideal for students and researchers to manage communication and tasks from weekly meetings.",
+  "requestFramePermissions": []
+}
